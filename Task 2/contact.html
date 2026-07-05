@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Paradigm Pet Professionals to request a virtual pet care consultation. We respond within 48 hours.">
+  <title>Contact Us | Paradigm Pet Professionals</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="top-header">
+    <div class="header-inner">
+      <a class="logo-link" href="index.html">
+        <img src="assets/logo.png" alt="Paradigm Pet Professionals home">
+      </a>
+      <form class="site-search" role="search" action="#" method="get">
+        <label for="site-search-input">Search</label>
+        <input type="search" id="site-search-input" name="q" placeholder="Search the site">
+      </form>
+    </div>
+  </header>
+
+  <nav class="site-nav-bar" aria-label="Main navigation">
+    <div class="nav-inner">
+      <ul class="nav-primary">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="cats.html">Cats</a></li>
+        <li><a href="dogs.html">Dogs</a></li>
+        <li><a href="birds.html">Birds</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+      </ul>
+      <ul class="nav-secondary">
+        <li><a href="#consultation-form">Consultation</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main id="main-content">
+    <section class="hero" aria-labelledby="page-title">
+      <h1 id="page-title">Contact Us</h1>
+      <p class="slogan">Request a consultation with our Pexperts</p>
+    </section>
+
+    <section class="contact-section" id="consultation-form" aria-labelledby="consultation-heading">
+      <h2 id="consultation-heading">Request a Consultation</h2>
+      <p class="form-note">Please fill out our contact form to request a consultation. We will contact you within 48 hours to schedule a consultation. <strong>All fields are required.</strong></p>
+
+      <form action="#" method="post" novalidate>
+        <fieldset>
+          <legend>Your Information</legend>
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="name">Full Name <span class="required" aria-hidden="true">*</span></label>
+              <input type="text" id="name" name="name" required autocomplete="name" aria-required="true">
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number <span class="required" aria-hidden="true">*</span></label>
+              <input type="tel" id="phone" name="phone" required autocomplete="tel" aria-required="true">
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address <span class="required" aria-hidden="true">*</span></label>
+              <input type="email" id="email" name="email" required autocomplete="email" aria-required="true">
+            </div>
+            <div class="form-group">
+              <label for="timezone">Time Zone <span class="required" aria-hidden="true">*</span></label>
+              <select id="timezone" name="timezone" required aria-required="true">
+                <option value="" disabled selected>Select your time zone</option>
+                <option value="America/New_York">Eastern Time (ET)</option>
+                <option value="America/Chicago">Central Time (CT)</option>
+                <option value="America/Denver">Mountain Time (MT)</option>
+                <option value="America/Los_Angeles">Pacific Time (PT)</option>
+                <option value="America/Anchorage">Alaska Time (AKT)</option>
+                <option value="Pacific/Honolulu">Hawaii Time (HT)</option>
+                <option value="America/Phoenix">Arizona (no DST)</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Pet Information</legend>
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="pet-name">Pet's Name <span class="required" aria-hidden="true">*</span></label>
+              <input type="text" id="pet-name" name="pet-name" required aria-required="true">
+            </div>
+            <div class="form-group">
+              <label for="pet-type">Pet Type <span class="required" aria-hidden="true">*</span></label>
+              <select id="pet-type" name="pet-type" required aria-required="true">
+                <option value="" disabled selected>Select pet type</option>
+                <option value="cat">Cat</option>
+                <option value="dog">Dog</option>
+                <option value="bird">Bird</option>
+                <option value="fish">Fish</option>
+                <option value="reptile">Reptile</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="pet-age">Pet's Age <span class="required" aria-hidden="true">*</span></label>
+              <input type="text" id="pet-age" name="pet-age" required placeholder="e.g., 2 years, 6 months" aria-required="true">
+            </div>
+          </div>
+        </fieldset>
+
+        <button type="submit" class="btn-primary">Submit Consultation Request</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p><strong>Paradigm Pet Professionals</strong></p>
+      <p>Evidence-based pet care advice for every pet lover</p>
+      <p>Virtual consultations and presentations | One-on-one consultations concerning individual pets | Group presentations regarding general pet care</p>
+      <p>&copy; 2026 Paradigm Pet Professionals. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>

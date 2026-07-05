@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 64" role="img" aria-label="Paradigm Pet Professionals">
+  <rect width="320" height="64" fill="#003B6D" rx="4"/>
+  <circle cx="32" cy="32" r="18" fill="#6699CC"/>
+  <circle cx="24" cy="26" r="3" fill="#003B6D"/>
+  <circle cx="40" cy="26" r="3" fill="#003B6D"/>
+  <ellipse cx="32" cy="36" rx="6" ry="4" fill="#003B6D"/>
+  <text x="58" y="28" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700">Paradigm Pet</text>
+  <text x="58" y="46" fill="#6699CC" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="400">Professionals</text>
+</svg>
